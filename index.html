@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bottle Shop</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>LEANG KIMCHHUN STORE</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#">Cart</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Our Product</h2>
+        <div class="products">
+            <div class="product-card">
+                <img src="images/bottle1.jpg" alt="Bottle 1">
+                <h3>Glass Bottle</h3>
+                <p>$5.00</p>
+                <button onclick="addToCart('Glass Bottle', 5)">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/bottle2.jpg" alt="Bottle 2">
+                <h3>Plastic Bottle</h3>
+                <p>$3.00</p>
+                <button onclick="addToCart('Plastic Bottle', 3)">Add to Cart</button>
+            </div>
+            <!-- Add more products here -->
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Bottle Shop</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
